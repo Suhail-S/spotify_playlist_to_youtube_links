@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Output of the scripts
+playlist_songs*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.DS_Store
